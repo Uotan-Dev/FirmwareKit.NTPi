@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="FirmwareKit.NTPi/FirmwareKit.NTPi.csproj" />
+  <Project Path="FirmwareKit.NTPi.Tests/FirmwareKit.NTPi.Tests.csproj" />
+  <Project Path="FirmwareKit.NTPi.CLI/FirmwareKit.NTPi.CLI.csproj" />
+  <Project Path="FirmwareKit.NTPi.Benchmarks/FirmwareKit.NTPi.Benchmarks.csproj" />
+</Solution>
